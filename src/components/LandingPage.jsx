@@ -38,7 +38,7 @@ const LandingPage = () => {
             <p>I'm</p>
             <Typewriter
               options={{
-                strings: ["Rasyid Nuruddin.", "a Frontend Dev.", "a UI/UX Designer."],
+                strings: ["Thajeem", "a Frontend Dev.", "a UI/UX Designer."],
                 autoStart: true,
                 loop: true,
               }}

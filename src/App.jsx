@@ -86,7 +86,7 @@ function App() {
       </div>
       <div className="">
         <div className="flex justify-center items-center text-white/50 font-jakarta text-sm md:text-base py-4">
-          <p>© 2025 Rasyid Nuruddin. All rights reserved.</p>
+          <p>© 2025 Thajeem. All rights reserved.</p>
         </div>
       </div>
     </div>
